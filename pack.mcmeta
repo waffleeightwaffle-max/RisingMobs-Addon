@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "risingmobs",
+        "pack_format": 15,
+        "description": "This mod adds customizable superpowers based on the own mobs in minecraft! My very first mod I've ever made :D",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}

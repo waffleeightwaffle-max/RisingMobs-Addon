@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "Nico"
+    ],
+    "environment": "*",
+    "id": "risingmobs",
+    "version": "1.0.0",
+    "name": "Rising Mobs",
+    "description": "This mod adds customizable superpowers based on the own mobs in minecraft! My very first mod I've ever made :D",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}
